@@ -19,7 +19,9 @@
 
                 {{-- CỘT TRÁI: TEXT & BUTTONS --}}
                 <div class="lg:col-span-6 text-left space-y-6">
-                    CÔNG TY TNHH MỘT THÀNH VIÊN THÀNH PHÚ TG
+                    <span class="text-white/70 font-bold uppercase tracking-[0.2em] text-[13px] block mb-2 border-l-2 border-[#E27121] pl-3">
+                        CÔNG TY TNHH MỘT THÀNH VIÊN THÀNH PHÚ TG
+                    </span>
 
                     {{-- Dòng kẻ ngang trang trí --}}
                     <div class="w-20 h-1 bg-[#00a2e8]"></div>
@@ -108,7 +110,9 @@
 
                 {{-- Nội dung Giới thiệu --}}
                 <div class="w-full lg:w-7/12 space-y-6">
-                    PHÒNG THÍ NGHIỆM LAS-XD 1412
+                    <h2 class="text-[#0088cc] text-2xl md:text-3xl font-extrabold uppercase leading-tight mb-6">
+                        PHÒNG THÍ NGHIỆM LAS-XD 1412
+                    </h2>
                     <div class="text-gray-600 text-[15px] leading-relaxed space-y-4">
                         <p>Công Ty TNHH Một Thành Viên Thành Phú TG được thành lập ngày 22/5/2014 theo Giấy Chứng Nhận Đăng
                             Ký Kinh Doanh do Sở Kế Hoạch Và Đầu Tư tỉnh Tiền Giang cấp. Trụ sở chính tại số 148A Đoàn Thị

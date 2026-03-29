@@ -5,11 +5,19 @@
 $title = 'Chứng chỉ hiệu chuẩn thiết bị';
 @endphp
 
-<section class="mx-auto w-full max-w-6xl px-5 py-16">
-    <div class="space-y-4 max-w-4xl">
-        <p class="text-sm uppercase tracking-[0.3em] text-black/50">Chứng chỉ</p>
-        <h1 class="text-4xl md:text-5xl font-display">Chứng chỉ hiệu chuẩn thiết bị</h1>
-        <p class="text-black/70">Trang này tập hợp các giấy chứng nhận hiệu chuẩn và minh chứng năng lực thiết bị phòng thí nghiệm, kiểm định của Hoàng Gia Việt Nam.</p>
+<section class="relative w-full h-[35vh] min-h-[300px] bg-[#003366] overflow-hidden">
+    <img src="{{ asset('images/banner.jpg') }}" alt="Chứng chỉ" class="absolute inset-0 w-full h-full object-cover opacity-30 animate-slow-zoom">
+    <div class="absolute inset-0 bg-gradient-to-t from-[#003366] to-transparent"></div>
+    <div class="relative max-w-7xl mx-auto px-4 h-full flex flex-col justify-center items-center text-center pt-10">
+        <p class="text-[#E27121] font-bold tracking-[0.3em] uppercase mb-4 border-b-2 border-[#E27121] inline-block pb-1">Hồ Sơ Năng Lực</p>
+        <h1 class="text-4xl md:text-5xl font-black text-white uppercase tracking-widest leading-tight">Chứng chỉ hiệu chuẩn</h1>
+    </div>
+</section>
+
+<section class="mx-auto w-full max-w-6xl px-5 py-12">
+    <div class="text-center max-w-3xl mx-auto mb-10">
+        <p class="text-gray-600 text-lg">Trang này tập hợp các giấy chứng nhận hiệu chuẩn và minh chứng năng lực thiết bị phòng thí nghiệm, kiểm định của Thành Phú TG.</p>
+        <div class="w-24 h-1 bg-[#E27121] mx-auto mt-6"></div>
     </div>
 
     <div class="mt-8 flex flex-wrap gap-3">

@@ -42,16 +42,16 @@
                         {{-- Dòng tên công ty --}}
                         <div class="flex items-center gap-2">
                             <span
-                                class="text-[10.5px] md:text-[12px] font-bold uppercase text-[#E27121] tracking-widest leading-none">
+                                class="text-[10.5px] md:text-[12px] font-bold uppercase text-[#E27121] tracking-widest leading-normal mb-0.5 block">
                                 CÔNG TY TNHH MTV THÀNH PHÚ TG
                             </span>
                         </div>
 
                         {{-- Tên trung tâm nổi bật --}}
                         <div class="relative flex items-center">
-                            <div class="bg-[#003366] text-white pl-3 md:pl-4 pr-5 md:pr-7 py-[7px] text-[14px] md:text-[18px] font-black uppercase tracking-[0.1em] leading-none shadow-md"
+                            <div class="bg-[#003366] text-white pl-3 md:pl-4 pr-5 md:pr-7 py-2 md:py-2.5 text-[14px] md:text-[18px] font-black uppercase tracking-[0.12em] leading-snug shadow-md"
                                 style="clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);">
-                                <span class="text-white/90">PHÒNG THÍ NGHIỆM</span>
+                                <span class="text-white/95 inline-block align-middle">PHÒNG THÍ NGHIỆM</span>
                                 <span class="mx-1 text-[#E27121]">LAS-XD 1412</span>
                                 <span class="text-white/90"></span>
                             </div>
